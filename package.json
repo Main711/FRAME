@@ -1,0 +1,22 @@
+{
+  "name": "frame-video",
+  "version": "1.0.0",
+  "description": "FRAME — видеохостинг",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "express": "5.1.0",
+    "multer": "2.0.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  }
+}
